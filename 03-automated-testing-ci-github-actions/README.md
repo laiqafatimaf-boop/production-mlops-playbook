@@ -238,7 +238,7 @@ TOTAL        58      3    95%
 
 ### Phase 4: Student Task 3 — Enforce Code Coverage Gate in CI
 
-Open **`.github/workflows/ci.yml`**. Look at Step 6:
+Open the repository-root **[`.github/workflows/ci.yml`](../.github/workflows/ci.yml)**. GitHub only discovers workflows in the repository-root `.github/workflows` directory, so this workflow sets the Lab 3 folder as its working directory. Look at the coverage gate:
 
 ```yaml
       # Step 6: Automated Unit & Batch Tests with Code Coverage
